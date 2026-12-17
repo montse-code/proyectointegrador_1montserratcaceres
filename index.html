@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pop colors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <h1>pop colors </h1>
+        <main>
+            <label for="cantidad">Cantidad de colores:</label>
+
+    <select id="cantidad">
+        <option value="6">6 colores</option>
+        <option value="8">8 colores</option>
+        <option value="9">9 colores</option>
+    </select>
+
+    <button id="generar">Generar paleta</button>
+
+    <label for="formato">Formato:</label>
+
+        <select id="formato">
+            <option value="hex">HEX</option>
+            <option value="rgb">RGB</option>
+            <option value="rgba">RGBA</option>
+            <option value="hsl">HSL</option>
+        </select>
+
+        <button id="copiarPaleta">
+            📋 Copiar paleta
+        </button>
+        <button id="descargarPaleta">
+    ⬇ Descargar paleta
+</button>
+        <p id="mensaje" role="status"></p>
+
+    <button id="pintor" aria-label="Lanzar pintura" hidden></button>
+
+    <div id="paleta"></div>
+
+    <section id="seccionFavoritos">
+    <h2>❤️ Mis favoritos</h2>
+    <p>Tus colores guardados</p>
+    <div id="listaFavoritos"></div>
+</section>
+        </main>
+
+        
+
+
+   <footer>2026 pop colors <br>desarrollado por a.montserrat.c.alvarenga
+
+    <p>¿Te gusta Pop Colors?</p>
+
+    <button id="meGusta" aria-pressed="false">
+        ❤️ Me gusta
+        <span id="contadorLikes">0</span>
+    </button>
+
+    <p>© 2026 Pop Colors - Desarrollado por Montserrat Caceres</p>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <script src="js/script.js"></script>
+</footer>
+</body> 
