@@ -124,3 +124,50 @@ Estudiante de desarrollo web - Henry.
 GitHub: https://github.com/montse-code
 
 Proyecto integrador - 2026.
+
+## Despliegue con GitHub Pages
+
+1. Subir el proyecto a un repositorio público de GitHub.
+2. Ingresar en Settings y seleccionar Pages.
+3. Seleccionar Deploy from a branch.
+4. Elegir la rama main y la carpeta / (root).
+5. Guardar la configuración.
+6. Esperar a que finalice la publicación.
+
+## Decisiones técnicas
+
+- Se utilizó HTML5 semántico para organizar el contenido
+  y facilitar la accesibilidad.
+
+- Se separaron HTML, CSS y JavaScript para mantener
+  el código organizado y facilitar su mantenimiento.
+
+- Se utilizó JavaScript puro, sin frameworks, para aplicar
+  los conocimientos adquiridos durante el módulo.
+
+- Se implementó Flexbox para distribuir las tarjetas
+  de colores.
+
+- Se utilizó Math.random() para generar colores aleatorios.
+
+- Se implementó la Clipboard API para copiar los códigos
+  de colores.
+
+- Se incorporó un personaje animado para mejorar
+  la experiencia del usuario.
+
+- Se utilizó Git y GitHub para registrar los cambios
+  realizados durante el desarrollo.
+
+- Se eligió GitHub Pages para publicar gratuitamente
+  la aplicación y facilitar su acceso.
+
+  ## Vista previa de la aplicación
+
+![Pop Colors en funcionamiento](documentacion/capturas-app/02-paleta-de-9-colores.webp)
+
+## Evidencias del desarrollo
+
+- [Capturas del funcionamiento de la aplicación](documentacion/capturas-app/)
+- [Documentación de las consultas a la IA](documentacion/capturas-ia/)
+- [Documentación funcional](documentacion/popcolor-documentacion.docx)
