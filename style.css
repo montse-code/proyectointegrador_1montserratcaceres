@@ -48,7 +48,7 @@ main {
 #pintor {
     width: 250px;
     height: 250px;
-    background-image: url("../img/pintor.gif");
+    background-image: url("./img/pintor.gif");
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
